@@ -1,19 +1,71 @@
-Welcome to Login Page
 <!DOCTYPE html>
 <html>
 <head>
     <title>Login Page</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #e6f0ff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        .login-container {
+            background-color: white;
+            padding: 35px;
+            width: 300px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+            text-align: center;
+        }
+
+        h2 {
+            color: #1a4d8f;
+        }
+
+        input {
+            width: 90%;
+            padding: 12px;
+            margin: 10px 0;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            background-color: #1a73e8;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #0b4fa3;
+        }
+
+        p {
+            font-size: 14px;
+        }
+    </style>
 </head>
+
 <body>
-    <h1>Welcome to Login Page</h1>
-    <form>
-        <label>Username:</label>
-        <input type="text" placeholder="Enter username"><br><br>
+    <div class="login-container">
+        <h2>Welcome Back!</h2>
+        <p>Please login to your account</p>
 
-        <label>Password:</label>
-        <input type="password" placeholder="Enter password"><br><br>
+        <form>
+            <input type="text" placeholder="Enter Username" required>
+            <input type="password" placeholder="Enter Password" required>
+            <button type="submit">Login</button>
+        </form>
 
-        <button type="submit">Login</button>
-    </form>
-</body>
+        <p>Don't have an account? Sign Up</p>
+OB    </div>
+OB</body>
 </html>
